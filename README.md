@@ -2,7 +2,7 @@
 Course: Licenciatura em Engenharia Informática e Multimédia
 Student(s): Joana Ramos
 Date: 08 março 2026
-Repository URL: ___________
+Repository URL: (https://github.com/joanar2004/Exercicio8_TP1_EcoSnapshot.git)
 ---
 ## 1. Introduction
 O **EcoSnapshot** é uma aplicação Android concebida para entusiastas da natureza e investigadores registarem observações da biodiversidade local. O objetivo principal é fornecer um guia de campo digital onde o utilizador pode catalogar espécies de fauna e flora, escrever descrições detalhadas e anexar fotografias capturadas no momento da observação.
